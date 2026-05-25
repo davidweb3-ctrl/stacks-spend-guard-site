@@ -31,8 +31,16 @@ Free static Vercel website for Stacks Spend Guard Talent website verification.
 ## Current URL
 
 ```text
-Pending Vercel deployment
+https://stacks-spend-guard-site.vercel.app/
 ```
+
+## Deployment
+
+2026-05-25:
+
+- Imported the GitHub repo into Vercel.
+- Vercel deployment succeeded.
+- `curl https://stacks-spend-guard-site.vercel.app/` confirms the Talent verification meta tag is present.
 
 ## Verification
 
@@ -48,7 +56,7 @@ This repo is a free static verification page only. It does not create a paid hos
 
 ## Next Action
 
-Import this repo into Vercel and use the resulting `*.vercel.app` URL as the Talent website URL.
+Use `https://stacks-spend-guard-site.vercel.app/` as the Talent website URL and click website verification.
 
 ## Follow-Up
 
